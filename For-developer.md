@@ -6,7 +6,7 @@
 | RC branch | _The development branch of the next version, e.g. v0.2.12-RC_ |
 | single feature | _The branch to enhancements or fixes_ |
 
-## merge event
+## Merge events
 
 | event | merge |
 | :-- | :-- |
