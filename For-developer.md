@@ -1,4 +1,4 @@
-## Branchs
+## Branches
 
 | Branch | Discription |
 | :-- | :-- |
@@ -10,9 +10,9 @@
 
 | event | merge |
 | :-- | :-- |
-| release | master => RC branch: `--rebase` |
-| PR | other:master => master: `--rebase` |
-| single feature| from master => RC branch: `--merge` |
+| release | **master => RC branch:** `--rebase` |
+| PR | **others:master => master:** `--rebase` |
+| single feature| **feature branch => RC branch:** `--merge` |
 
 ## Commit message
 
