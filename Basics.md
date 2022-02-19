@@ -219,9 +219,9 @@ Please open the code block below to view the complete sample configuration :
 
   # Header config
   [params.header]
-    # desktop header mode ("fixed", "normal", "auto")
-    desktopMode = "fixed"
-    # mobile header mode ("fixed", "normal", "auto")
+    # desktop header mode ("sticky", "normal", "auto")
+    desktopMode = "sticky"
+    # mobile header mode ("sticky", "normal", "auto")
     mobileMode = "auto"
     # {{< version 0.2.0 >}} Header title config
     [params.header.title]
@@ -388,6 +388,8 @@ Please open the code block below to view the complete sample configuration :
     linkToMarkdown = true
     # {{< version 0.2.4 >}} whether to show the full text content in RSS
     rssFullText = false
+    # {{< version 0.2.13 >}} Page style ("normal", "wide", ...)
+    pageStyle = "normal"
     # {{< version 0.2.0 >}} Table of the contents config
     [params.page.toc]
       # whether to enable the table of the contents
@@ -396,6 +398,8 @@ Please open the code block below to view the complete sample configuration :
       keepStatic = true
       # whether to make the table of the contents in the sidebar automatically collapsed
       auto = true
+      # {{< version 0.2.13 >}} position of TOC ("left", "right")
+      position = "right"
     # {{< version 0.2.0 changed >}} {{< link "https://katex.org/" KaTeX >}} mathematical formulas (https://katex.org)
     [params.page.math]
       enable = true
@@ -461,9 +465,23 @@ Please open the code block below to view the complete sample configuration :
       Skype = false
       Trello = false
       Mix = false
-    # {{< version 0.2.0 changed >}} Comment config
+    # {{< version 0.2.13 changed >}} Comment config
     [params.page.comment]
-      enable = true
+      enable = false
+      # {{< version 0.2.13 >}}
+      # {{< link "https://artalk.js.org/" Artalk >}} comment config (https://artalk.js.org/)
+      [params.page.comment.artalk]
+        enable = false
+        server = "https://yourdomain/api/"
+        site = "默认站点"
+        placeholder = ""
+        noComment = ""
+        sendBtn = ""
+        editorTravel = true
+        flatMode = 'auto'
+        maxNesting = 3
+        # Tip: It take effect when params.page.lightgallery is enabled.
+        lightgallery = false
       # {{< link "https://disqus.com/" Disqus >}} comment config (https://disqus.com)
       [params.page.comment.disqus]
         # {{< version 0.1.1 >}}
@@ -569,7 +587,7 @@ Please open the code block below to view the complete sample configuration :
     # watermark's transparency
     opacity = 0.1
     # parent of watermark's container
-    appendTo = '.wrapper>.main'
+    appendTo = '.wrapper>main'
     # watermark's width. unit: px
     width = 150
     # watermark's height. unit: px
@@ -582,13 +600,15 @@ Please open the code block below to view the complete sample configuration :
     rotate = 15
     # watermark's fontSize. unit: rem
     fontSize = 0.85
+    # watermark's fontFamily
+    fontFamily = 'inherit'
 
   # {{< version 0.2.12 >}} Busuanzi count
   [params.ibruce]
     enable = true
     # Enable in post meta
     enablePost = false
-    # Site creation time e.g. '2019-02-03T1934+08:00'
+    # Site creation time e.g. '2019-02-03T19:30:34+08:00'
     siteTime = ''
 
   # Site verification code config for Google/Bing/Yandex/Pinterest/Baidu
@@ -644,8 +664,15 @@ Please open the code block below to view the complete sample configuration :
     polyfill = false
     # whether to use object-fit-images to be compatible with older browsers
     objectFit = false
+  
+  # {{< version 0.2.12 >}} Custom JS at last
+  # "_custom.js" located in "themes/FixIt/assets/js/"
+  # you can store your custom JS file in the same path under your project:
+  # "assets/js/_custom.js"
+  [params.customJS]
+    enable = true
 
-# Markup related config in Hugo
+# Markup related configuration in Hugo
 [markup]
   # {{< link "https://gohugo.io/content-management/syntax-highlighting" "Syntax Highlighting" >}} (https://gohugo.io/content-management/syntax-highlighting)
   [markup.highlight]
