@@ -419,6 +419,8 @@ Please open the code block below to view the complete sample configuration :
       reminder = 90
       # Display warning if the last modified time is more than 180 days ago
       warning = 180
+      # If the article expires, close the comment or not
+      closeComment = true
     # {{< version 0.2.0 changed >}} {{< link "https://katex.org/" KaTeX >}} mathematical formulas (https://katex.org)
     [params.page.math]
       enable = true
