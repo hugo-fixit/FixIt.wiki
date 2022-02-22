@@ -413,7 +413,7 @@ Please open the code block below to view the complete sample configuration :
       # {{< version 0.2.13 >}} position of TOC ("left", "right")
       position = "right"
     # {{< version 0.2.13 >}} Display a message at the beginning of an article to warn the reader that its content might be expired
-    [params.page.expiredReminder]
+    [params.page.expirationReminder]
       enable = false
       # Display the reminder if the last modified time is more than 90 days ago
       reminder = 90
