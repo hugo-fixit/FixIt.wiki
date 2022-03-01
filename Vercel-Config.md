@@ -6,11 +6,11 @@ Root Directory: ./
 
 ```bash
 # install
-git clone https://github.com/Lruihao/FixIt.git FixIt
+git clone https://github.com/Lruihao/FixIt.git FixIt && rm -rf .git && cp -rf FixIt/.git .git
 
 # build
-hugo -v --source=FixIt/exampleSite  --themesDir ../.. --gc
+hugo -v --source=exampleSite --themesDir ../.. --theme $PWD --gc
 
 # output
-FixIt/exampleSite/public
+exampleSite/public
 ```
