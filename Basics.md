@@ -158,7 +158,7 @@ Please open the code block below to view the complete sample configuration :
 
 ```toml
 [params]
-  # {{< version 0.2.0 changed >}} FixIt theme version
+  # FixIt CHANGED | 0.2.0 FixIt theme version
   version = "0.2.X"
   # site description
   description = "This is My New Hugo Site"
@@ -168,17 +168,17 @@ Please open the code block below to view the complete sample configuration :
   defaultTheme = "auto"
   # public git repo url only then enableGitInfo is true
   gitRepo = ""
-  # {{< version 0.1.1 >}} which hash function used for SRI, when empty, no SRI is used
+  # FixIt NEW | 0.1.1 which hash function used for SRI, when empty, no SRI is used
   # ("sha256", "sha384", "sha512", "md5")
   fingerprint = ""
-  # {{< version 0.2.0 >}} date format
+  # FixIt NEW | 0.2.0 date format
   dateFormat = "2006-01-02"
   # website images for Open Graph and Twitter Cards
   images = ["/logo.png"]
-  # {{< version 0.2.12 >}} enable PWA
+  # FixIt NEW | 0.2.12 enable PWA
   enablePWA = true
 
-  # {{< version 0.2.0 >}} App icon config
+  # FixIt NEW | 0.2.0 App icon config
   [params.app]
     # optional site title override for the app when added to an iOS home screen or Android launcher
     title = "FixIt"
@@ -190,12 +190,12 @@ Please open the code block below to view the complete sample configuration :
     iconColor = "#5bbad5"
     # Windows v8-10 tile color
     tileColor = "#da532c"
-    # {{< version 0.2.12 changed >}} Android browser theme color
+    # FixIt CHANGED | 0.2.12 Android browser theme color
     [params.app.themeColor]
       light = "#ffffff"
       dark = "#252627"
 
-  # {{< version 0.2.0 >}} Search config
+  # FixIt NEW | 0.2.0 Search config
   [params.search]
     enable = true
     # type of search engine ("lunr", "algolia")
@@ -204,13 +204,13 @@ Please open the code block below to view the complete sample configuration :
     contentLength = 4000
     # placeholder of the search bar
     placeholder = ""
-    # {{< version 0.2.1 >}} max number of results length
+    # FixIt NEW | 0.2.1 max number of results length
     maxResultLength = 10
-    # {{< version 0.2.3 >}} snippet length of the result
+    # FixIt NEW | 0.2.3 snippet length of the result
     snippetLength = 30
-    # {{< version 0.2.1 >}} HTML tag name of the highlight part in results
+    # FixIt NEW | 0.2.1 HTML tag name of the highlight part in results
     highlightTag = "em"
-    # {{< version 0.2.4 >}} whether to use the absolute URL based on the baseURL in search index
+    # FixIt NEW | 0.2.4 whether to use the absolute URL based on the baseURL in search index
     absoluteURL = false
     [params.search.algolia]
       index = ""
@@ -223,7 +223,7 @@ Please open the code block below to view the complete sample configuration :
     desktopMode = "sticky"
     # mobile header mode ("sticky", "normal", "auto")
     mobileMode = "auto"
-    # {{< version 0.2.0 >}} Header title config
+    # FixIt NEW | 0.2.0 Header title config
     [params.header.title]
       # URL of the LOGO
       logo = ""
@@ -233,19 +233,19 @@ Please open the code block below to view the complete sample configuration :
       pre = ""
       # you can add extra information after the name (HTML format is supported), such as icons
       post = ""
-      # {{< version 0.2.5 >}} whether to use typeit animation for title name
+      # FixIt NEW | 0.2.5 whether to use typeit animation for title name
       typeit = false
 
   # Footer config
   [params.footer]
     enable = true
-    # {{< version 0.2.0 >}} Custom content (HTML format is supported)
+    # FixIt NEW | 0.2.0 Custom content (HTML format is supported)
     custom = ''
-    # {{< version 0.2.0 >}} whether to show Hugo and theme info
+    # FixIt NEW | 0.2.0 whether to show Hugo and theme info
     hugo = true
-    # {{< version 0.2.0 >}} whether to show copyright info
+    # FixIt NEW | 0.2.0 whether to show copyright info
     copyright = true
-    # {{< version 0.2.0 >}} whether to show the author
+    # FixIt NEW | 0.2.0 whether to show the author
     author = true
     # Site creation time
     since = 2019
@@ -254,7 +254,7 @@ Please open the code block below to view the complete sample configuration :
     # license info (HTML format is supported)
     license = '<a rel="license external nofollow noopener noreffer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a>'
 
-  # {{< version 0.2.0 >}} Section (all posts) page config
+  # FixIt NEW | 0.2.0 Section (all posts) page config
   [params.section]
     # special amount of posts in each section page
     paginate = 20
@@ -262,14 +262,14 @@ Please open the code block below to view the complete sample configuration :
     dateFormat = "01-02"
     # amount of RSS pages
     rss = 10
-    # {{< version 0.2.13 >}} recently updated posts settings
+    # FixIt NEW | 0.2.13 recently updated posts settings
     [params.section.recentlyUpdated]
       enable = false
       rss = false
       days = 30
       maxCount = 10
 
-  # {{< version 0.2.0 >}} List (category or tag) page config
+  # FixIt NEW | 0.2.0 List (category or tag) page config
   [params.list]
     # special amount of posts in each list page
     paginate = 20
@@ -280,18 +280,18 @@ Please open the code block below to view the complete sample configuration :
 
   # Home page config
   [params.home]
-    # {{< version 0.2.0 >}} amount of RSS pages
+    # FixIt NEW | 0.2.0 amount of RSS pages
     rss = 10
     # Home page profile
     [params.home.profile]
       enable = true
-      # {{< version 0.2.13 >}} Gravatar mirror site domain, default: "www.gravatar.com"
+      # FixIt NEW | 0.2.13 Gravatar mirror site domain, default: "www.gravatar.com"
       gravatarSite = ""
       # Gravatar Email for preferred avatar in home page
       gravatarEmail = ""
       # URL of avatar shown in home page
       avatarURL = "/images/avatar.png"
-      # {{< version 0.2.7 changed >}} title shown in home page (HTML format is supported)
+      # FixIt CHANGED | 0.2.7 title shown in home page (HTML format is supported)
       title = ""
       # subtitle shown in home page
       subtitle = "This is My New Hugo Site"
@@ -299,7 +299,7 @@ Please open the code block below to view the complete sample configuration :
       typeit = true
       # whether to show social links
       social = true
-      # {{< version 0.2.0 >}} disclaimer (HTML format is supported)
+      # FixIt NEW | 0.2.0 disclaimer (HTML format is supported)
       disclaimer = ""
     # Home page posts
     [params.home.posts]
@@ -371,7 +371,7 @@ Please open the code block below to view the complete sample configuration :
     XMPP = ""
     Matrix = ""
     Bilibili = ""
-    # ORCID, ... , CSDN {{< version 0.2.13 >}}
+    # ORCID, ... , CSDN FixIt NEW | 0.2.13
     ORCID = ""
     Liberapay = ""
     Ko-Fi = ""
@@ -382,43 +382,43 @@ Please open the code block below to view the complete sample configuration :
     Diaspora = ""
     CSDN = ""
     Email = "xxxx@xxxx.com"
-    RSS = true # {{< version 0.2.0 >}}
+    RSS = true # FixIt NEW | 0.2.0
 
-  # {{< version 0.2.0 changed >}} Page config
+  # FixIt CHANGED | 0.2.0 Page config
   [params.page]
-    # {{< version 0.2.0 >}} whether to hide a page from home page
+    # FixIt NEW | 0.2.0 whether to hide a page from home page
     hiddenFromHomePage = false
-    # {{< version 0.2.0 >}} whether to hide a page from search results
+    # FixIt NEW | 0.2.0 whether to hide a page from search results
     hiddenFromSearch = false
-    # {{< version 0.2.0 >}} whether to enable twemoji
+    # FixIt NEW | 0.2.0 whether to enable twemoji
     twemoji = false
     # whether to enable lightgallery
     lightgallery = false
-    # {{< version 0.2.0 >}} whether to enable the ruby extended syntax
+    # FixIt NEW | 0.2.0 whether to enable the ruby extended syntax
     ruby = true
-    # {{< version 0.2.0 >}} whether to enable the fraction extended syntax
+    # FixIt NEW | 0.2.0 whether to enable the fraction extended syntax
     fraction = true
-    # {{< version 0.2.0 >}} whether to enable the fontawesome extended syntax
+    # FixIt NEW | 0.2.0 whether to enable the fontawesome extended syntax
     fontawesome = true
     # license info (HTML format is supported)
     license = '<a rel="license external nofollow noopener noreffer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a>'
     # whether to show link to Raw Markdown content of the content
     linkToMarkdown = true
-    # {{< version 0.2.4 >}} whether to show the full text content in RSS
+    # FixIt NEW | 0.2.4 whether to show the full text content in RSS
     rssFullText = false
-    # {{< version 0.2.13 >}} Page style ("normal", "wide", ...)
+    # FixIt NEW | 0.2.13 Page style ("normal", "wide", ...)
     pageStyle = "normal"
-    # {{< version 0.2.0 >}} Table of the contents config
+    # FixIt NEW | 0.2.0 Table of the contents config
     [params.page.toc]
       # whether to enable the table of the contents
       enable = true
-      # {{< version 0.2.9 >}} whether to keep the static table of the contents in front of the post
+      # FixIt NEW | 0.2.9 whether to keep the static table of the contents in front of the post
       keepStatic = true
       # whether to make the table of the contents in the sidebar automatically collapsed
       auto = true
-      # {{< version 0.2.13 >}} position of TOC ("left", "right")
+      # FixIt NEW | 0.2.13 position of TOC ("left", "right")
       position = "right"
-    # {{< version 0.2.13 >}} Display a message at the beginning of an article to warn the reader that its content might be expired
+    # FixIt NEW | 0.2.13 Display a message at the beginning of an article to warn the reader that its content might be expired
     [params.page.expirationReminder]
       enable = false
       # Display the reminder if the last modified time is more than 90 days ago
@@ -426,8 +426,8 @@ Please open the code block below to view the complete sample configuration :
       # Display warning if the last modified time is more than 180 days ago
       warning = 180
       # If the article expires, close the comment or not
-      closeComment = true
-    # {{< version 0.2.0 changed >}} {{< link "https://katex.org/" KaTeX >}} mathematical formulas (https://katex.org)
+      closeComment = false
+    # FixIt CHANGED | 0.2.0 KaTeX mathematical formulas (https://katex.org)
     [params.page.math]
       enable = true
       # default block delimiter is $$ ... $$ and \\[ ... \\]
@@ -440,13 +440,15 @@ Please open the code block below to view the complete sample configuration :
       copyTex = true
       # KaTeX extension mhchem
       mhchem = true
-    # {{< version 0.2.0 >}} Code config
+    # FixIt NEW | 0.2.0 Code config
     [params.page.code]
       # whether to show the copy button of the code block
       copy = true
       # the maximum number of lines of displayed code by default
       maxShownLines = 10
-    # {{< version 0.2.0 >}} {{< link "https://docs.mapbox.com/mapbox-gl-js" "Mapbox GL JS" >}} config (https://docs.mapbox.com/mapbox-gl-js)
+      # FixIt NEW | 0.2.13 whether code blocks can be edited
+      editableCode = false
+    # FixIt NEW | 0.2.0 Mapbox GL JS config (https://docs.mapbox.com/mapbox-gl-js)
     [params.page.mapbox]
       # access token of Mapbox GL JS
       accessToken = ""
@@ -454,15 +456,15 @@ Please open the code block below to view the complete sample configuration :
       lightStyle = "mapbox://styles/mapbox/light-v9"
       # style for the dark theme
       darkStyle = "mapbox://styles/mapbox/dark-v9"
-      # whether to add {{< link "https://docs.mapbox.com/mapbox-gl-js/api#navigationcontrol" NavigationControl >}}
+      # whether to add NavigationControl
       navigation = true
-      # whether to add {{< link "https://docs.mapbox.com/mapbox-gl-js/api#geolocatecontrol" GeolocateControl >}}
+      # whether to add GeolocateControl
       geolocate = true
-      # whether to add {{< link "https://docs.mapbox.com/mapbox-gl-js/api#scalecontrol" ScaleControl >}}
+      # whether to add ScaleControl
       scale = true
-      # whether to add {{< link "https://docs.mapbox.com/mapbox-gl-js/api#fullscreencontrol" FullscreenControl >}}
+      # whether to add FullscreenControl
       fullscreen = true
-    # {{< version 0.2.0 changed >}} social share links in post page
+    # FixIt CHANGED | 0.2.0 social share links in post page
     [params.page.share]
       enable = true
       Twitter = true
@@ -492,10 +494,10 @@ Please open the code block below to view the complete sample configuration :
       Skype = false
       Trello = false
       Mix = false
-    # {{< version 0.2.13 changed >}} Comment config
+    # FixIt CHANGED | 0.2.13 Comment config
     [params.page.comment]
       enable = false
-      # {{< version 0.2.13 >}} {{< link "https://artalk.js.org/" Artalk >}} comment config (https://artalk.js.org/)
+      # FixIt NEW | 0.2.13 Artalk comment config (https://artalk.js.org/)
       [params.page.comment.artalk]
         enable = false
         server = "https://yourdomain/api/"
@@ -508,21 +510,21 @@ Please open the code block below to view the complete sample configuration :
         maxNesting = 3
         # It take effect when `params.page.lightgallery` is enabled
         lightgallery = false
-      # {{< link "https://disqus.com/" Disqus >}} comment config (https://disqus.com)
+      # Disqus comment config (https://disqus.com)
       [params.page.comment.disqus]
-        # {{< version 0.1.1 >}}
+        # FixIt NEW | 0.1.1
         enable = false
         # Disqus shortname to use Disqus in posts
         shortname = ""
-      # {{< link "https://github.com/gitalk/gitalk" Gitalk >}} comment config (https://github.com/gitalk/gitalk)
+      # Gitalk comment config (https://github.com/gitalk/gitalk)
       [params.page.comment.gitalk]
-        # {{< version 0.1.1 >}}
+        # FixIt NEW | 0.1.1
         enable = false
         owner = ""
         repo = ""
         clientId = ""
         clientSecret = ""
-      # {{< link "https://github.com/xCss/Valine" Valine >}} comment config (https://github.com/xCss/Valine)
+      # Valine comment config (https://github.com/xCss/Valine)
       [params.page.comment.valine]
         enable = false
         appId = ""
@@ -537,14 +539,14 @@ Please open the code block below to view the complete sample configuration :
         highlight = true
         enableQQ = false
         serverURLs = ""
-        # {{< version 0.2.6 >}} emoji data file name, default is "google.yml"
+        # FixIt NEW | 0.2.6 emoji data file name, default is "google.yml"
         # ("apple.yml", "google.yml", "facebook.yml", "twitter.yml")
         # located in "themes/FixIt/assets/data/emoji/" directory
         # you can store your own data files in the same path under your project:
         # "assets/data/emoji/"
         emoji = ""
-        commentCount = true # {{< version 0.2.13 >}}
-      # {{< version 0.2.13 >}} {{< link "https://waline.js.org" Waline >}} comment config (https://waline.js.org)
+        commentCount = true # FixIt NEW | 0.2.13
+      # FixIt NEW | 0.2.13 Waline comment config (https://waline.js.org)
       [params.page.comment.waline]
         enable = false
         serverURL = ""
@@ -559,14 +561,14 @@ Please open the code block below to view the complete sample configuration :
         highlight = true
         mathTagSupport = false
         commentCount = false
-      # {{< link "https://developers.facebook.com/docs/plugins/comments" "Facebook comment" >}} config (https://developers.facebook.com/docs/plugins/comments)
+      # Facebook comment config (https://developers.facebook.com/docs/plugins/comments)
       [params.page.comment.facebook]
         enable = false
         width = "100%"
         numPosts = 10
         appId = ""
         languageCode = ""
-      # {{< version 0.2.0 >}} {{< link "https://comments.app/" "Telegram comments" >}} config (https://comments.app)
+      # FixIt NEW | 0.2.0 Telegram comments config (https://comments.app)
       [params.page.comment.telegram]
         enable = false
         siteID = ""
@@ -576,10 +578,10 @@ Please open the code block below to view the complete sample configuration :
         colorful = true
         dislikes = false
         outlined = false
-      # {{< version 0.2.0 >}} {{< link "https://commento.io/" "Commento" >}} comment config (https://commento.io)
+      # FixIt NEW | 0.2.0 Commento comment config (https://commento.io)
       [params.page.comment.commento]
         enable = false
-      # {{< version 0.2.5 >}} {{< link "https://utteranc.es/" "Utterances" >}} comment config (https://utteranc.es)
+      # FixIt NEW | 0.2.5 Utterances comment config (https://utteranc.es)
       [params.page.comment.utterances]
         enable = false
         # owner/repo
@@ -588,7 +590,7 @@ Please open the code block below to view the complete sample configuration :
         label = ""
         lightTheme = "github-light"
         darkTheme = "github-dark"
-      # {{< version 0.2.13 >}} {{< link "https://twikoo.js.org/" "Twikoo" >}} comment config (https://twikoo.js.org/)
+      # FixIt NEW | 0.2.13 Twikoo comment config (https://twikoo.js.org/)
       [params.page.comment.twikoo]
         enable = false
         envId = ""
@@ -598,7 +600,7 @@ Please open the code block below to view the complete sample configuration :
         commentCount = true
         # It take effect when `params.page.lightgallery` is enabled
         lightgallery = false
-    # {{< version 0.2.7 >}} Third-party library config
+    # FixIt NEW | 0.2.7 Third-party library config
     [params.page.library]
       [params.page.library.css]
         # someCSS = "some.css"
@@ -610,7 +612,7 @@ Please open the code block below to view the complete sample configuration :
         # located in "assets/"
         # Or
         # someJavascript = "https://cdn.example.com/some.js"
-    # {{< version 0.2.10 changed >}} Page SEO config
+    # FixIt CHANGED | 0.2.10 Page SEO config
     [params.page.seo]
       # image URL
       images = []
@@ -619,7 +621,7 @@ Please open the code block below to view the complete sample configuration :
         name = ""
         logoUrl = ""
 
-  # {{< version 0.2.5 >}} TypeIt config
+  # FixIt NEW | 0.2.5 TypeIt config
   [params.typeit]
     # typing speed between each step (measured in milliseconds)
     speed = 100
@@ -630,7 +632,7 @@ Please open the code block below to view the complete sample configuration :
     # cursor duration after typing finishing (measured in milliseconds, "-1" means unlimited)
     duration = -1
 
-  # {{< version 0.2.12 >}} Watermark config
+  # FixIt NEW | 0.2.12 Watermark config
   # Detail config see https://github.com/Lruihao/watermark#readme
   [params.watermark]
     enable = false
@@ -655,7 +657,7 @@ Please open the code block below to view the complete sample configuration :
     # watermark's fontFamily
     fontFamily = 'inherit'
 
-  # {{< version 0.2.12 >}} Busuanzi count
+  # FixIt NEW | 0.2.12 Busuanzi count
   [params.ibruce]
     enable = true
     # Enable in post meta
@@ -673,14 +675,14 @@ Please open the code block below to view the complete sample configuration :
     so = ""
     sogou = ""
 
-  # {{< version 0.2.10 >}} Site SEO config
+  # FixIt NEW | 0.2.10 Site SEO config
   [params.seo]
     # image URL
     image = ""
     # thumbnail URL
     thumbnailUrl = ""
 
-  # {{< version 0.2.0 >}} Analytics config
+  # FixIt NEW | 0.2.0 Analytics config
   [params.analytics]
     enable = false
     # Google Analytics
@@ -694,7 +696,7 @@ Please open the code block below to view the complete sample configuration :
       # server url for your tracker if you're self hosting
       server = ""
 
-  # {{< version 0.2.7 >}} Cookie consent config
+  # FixIt NEW | 0.2.7 Cookie consent config
   [params.cookieconsent]
     enable = true
     # text strings used for Cookie consent banner
@@ -703,7 +705,7 @@ Please open the code block below to view the complete sample configuration :
       dismiss = ""
       link = ""
 
-  # {{< version 0.2.7 changed >}} CDN config for third-party library files
+  # FixIt CHANGED | 0.2.7 CDN config for third-party library files
   [params.cdn]
     # CDN data file name, disabled by default
     # ("jsdelivr.yml")
@@ -712,14 +714,14 @@ Please open the code block below to view the complete sample configuration :
     # "assets/data/cdn/"
     data = ""
 
-  # {{< version 0.2.8 >}} Compatibility config
+  # FixIt NEW | 0.2.8 Compatibility config
   [params.compatibility]
     # whether to use Polyfill.io to be compatible with older browsers
     polyfill = false
     # whether to use object-fit-images to be compatible with older browsers
     objectFit = false
   
-  # {{< version 0.2.12 >}} Custom JS at last
+  # FixIt NEW | 0.2.12 Custom JS at last
   # "_custom.js" located in "themes/FixIt/assets/js/"
   # you can store your custom JS file in the same path under your project:
   # "assets/js/_custom.js"
@@ -728,15 +730,16 @@ Please open the code block below to view the complete sample configuration :
 
 # Markup related configuration in Hugo
 [markup]
-  # {{< link "https://gohugo.io/content-management/syntax-highlighting" "Syntax Highlighting" >}} (https://gohugo.io/content-management/syntax-highlighting)
+  # Syntax Highlighting (https://gohugo.io/content-management/syntax-highlighting)
   [markup.highlight]
+    ########## necessary configurations ##########
+    # https://github.com/Lruihao/FixIt/issues/43
     codeFences = true
-    guessSyntax = true
     lineNos = true
     lineNumbersInTable = true
-    # false is a necessary configuration
-    # ({{< link "https://github.com/dillonzq/LoveIt/issues/158" >}})
-    noClasses = false
+    noClasses = false 
+    ########## necessary configurations ##########
+    guessSyntax = true
   # Goldmark is from Hugo 0.60 the default library used for Markdown
   [markup.goldmark]
     [markup.goldmark.extensions]
@@ -767,12 +770,12 @@ Please open the code block below to view the complete sample configuration :
   filename = "sitemap.xml"
   priority = 0.5
 
-# {{< link "https://gohugo.io/content-management/urls#permalinks" "Permalinks config" >}} (https://gohugo.io/content-management/urls#permalinks)
+# Permalinks config (https://gohugo.io/content-management/urls#permalinks)
 [Permalinks]
   # posts = ":year/:month/:filename"
   posts = ":filename"
 
-# {{< link "https://gohugo.io/about/hugo-and-gdpr/" "Privacy config" >}} (https://gohugo.io/about/hugo-and-gdpr/)
+# Privacy config (https://gohugo.io/about/hugo-and-gdpr/)
 [privacy]
   [privacy.twitter]
     enableDNT = true
@@ -792,7 +795,7 @@ Please open the code block below to view the complete sample configuration :
 
 # Options to make hugo output files
 [outputs]
-  # {{< version 0.2.0 changed >}}
+  # FixIt CHANGED | 0.2.0
   home = ["HTML", "RSS", "JSON"]
   page = ["HTML", "MarkDown"]
   section = ["HTML", "RSS"]
