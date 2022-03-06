@@ -444,10 +444,10 @@ Please open the code block below to view the complete sample configuration :
     [params.page.code]
       # whether to show the copy button of the code block
       copy = true
+      # FixIt NEW | 0.2.13 whether to show the edit button of the code block
+      edit = true
       # the maximum number of lines of displayed code by default
       maxShownLines = 10
-      # FixIt NEW | 0.2.13 whether code blocks can be edited
-      editableCode = false
     # FixIt NEW | 0.2.0 Mapbox GL JS config (https://docs.mapbox.com/mapbox-gl-js)
     [params.page.mapbox]
       # access token of Mapbox GL JS
