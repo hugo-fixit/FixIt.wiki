@@ -5,6 +5,8 @@ Root Directory: ./
 ```
 
 ```bash
+# invalid in pull request
+
 # install
 git clone https://github.com/Lruihao/FixIt.git FixIt && cd FixIt && git checkout $VERCEL_GIT_COMMIT_SHA
 
