@@ -10,7 +10,7 @@ Root Directory: ./ (Include source files outside of the Root Directory in the Bu
     git clone https://github.com/Lruihao/FixIt.git FixIt && rm -rf FixIt/.git && cp -rf .git FixIt/.git && cd FixIt && git checkout $VERCEL_GIT_COMMIT_SHA
 
     # build
-    hugo -v --source=FixIt/exampleSite --themesDir ../.. --theme $PWD --gc
+    hugo -v --source=FixIt/exampleSite --themesDir ../.. --theme $PWD --gc --minify
 
     # output
     FixIt/exampleSite/public
@@ -25,7 +25,7 @@ Root Directory: ./ (Include source files outside of the Root Directory in the Bu
 
     # last modify date error of posts
     # build
-    hugo -v --source=exampleSite --themesDir ../.. --theme $PWD --gc
+    hugo -v --source=exampleSite --themesDir ../.. --theme $PWD --gc --minify
 
     # output
     exampleSite/public
@@ -37,7 +37,7 @@ Root Directory: ./ (Include source files outside of the Root Directory in the Bu
     git clone https://github.com/Lruihao/FixIt.git FixIt && cd FixIt && git checkout $VERCEL_GIT_COMMIT_SHA
 
     # build
-    hugo -v --source=FixIt/exampleSite --themesDir ../.. --gc
+    hugo -v --source=FixIt/exampleSite --themesDir ../.. --gc --minify
 
     # output
     FixIt/exampleSite/public
