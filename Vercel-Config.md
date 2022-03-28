@@ -1,14 +1,13 @@
 ```
 Framework Preset: Hugo
-Root Directory: ./ 
-(Include source files outside of the Root Directory in the Build Step.)
+Root Directory: ./ (Include source files outside of the Root Directory in the Build Step.)
 ```
 
 - useful
 
     ```bash useful
     # install
-    git clone https://github.com/Lruihao/FixIt.git FixIt && rm -rf .FixIt/git && cp -rf .git FixIt/.git && cd FixIt && git checkout $VERCEL_GIT_COMMIT_SHA
+    git clone https://github.com/Lruihao/FixIt.git FixIt && rm -rf FixIt/.git && cp -rf .git FixIt/.git && cd FixIt && git checkout $VERCEL_GIT_COMMIT_SHA
 
     # build
     hugo -v --source=FixIt/exampleSite --themesDir ../.. --theme $PWD --gc
