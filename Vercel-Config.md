@@ -6,14 +6,7 @@ Root Directory: ./ (Include source files outside of the Root Directory in the Bu
 - useful
 
     ```bash useful
-    # install
-    git clone https://github.com/Lruihao/FixIt.git FixIt && rm -rf FixIt/.git && cp -rf .git FixIt/.git && cd FixIt && git checkout $VERCEL_GIT_COMMIT_SHA
-
-    # build
-    hugo -v --source=FixIt/exampleSite --themesDir ../.. --theme $PWD --gc --minify
-
-    # output
-    FixIt/exampleSite/public
+    # Currently no command available
     ```
 
     > By default, Vercel ignores certain files and folders for security and performance reasons, preventing them from being uploaded during the deployment process. [#ignored-files-and-folders](https://vercel.com/docs/concepts/deployments/build-step#ignored-files-and-folders)
