@@ -32,7 +32,8 @@ Root Directory: ./ (Include source files outside of the Root Directory in the Bu
     git clone https://github.com/Lruihao/FixIt.git FixIt && cd FixIt && git checkout $VERCEL_GIT_COMMIT_SHA
 
     # build
-    hugo -v --source=FixIt/exampleSite --themesDir ../.. --gc --minify
+    # `BUILD_DRAFTS`: --buildDrafts (Preview, Development)
+    hugo -v --source=FixIt/exampleSite --themesDir ../.. --gc --minify $BUILD_DRAFTS
 
     # output
     FixIt/exampleSite/public
