@@ -33,7 +33,7 @@ Root Directory: ./ (Include source files outside of the Root Directory in the Bu
 
     # build
     # `BUILD_DRAFTS`: --buildDrafts (Preview, Development)
-    hugo -v --source=FixIt/exampleSite --themesDir ../.. --gc --minify $BUILD_DRAFTS
+    hugo -v --source=FixIt/exampleSite --themesDir ../.. $BUILD_DRAFTS --gc --minify
 
     # output
     FixIt/exampleSite/public
