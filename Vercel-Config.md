@@ -27,9 +27,9 @@ Root Directory: ./ (Include source files outside of the Root Directory in the Bu
     ```bash deprecated
     # invalid in pull request
     # install
-    git clone -b $VERCEL_GIT_COMMIT_REF https://github.com/Lruihao/FixIt.git FixIt && npm install
+    rm -rf FixIt && git clone -b $VERCEL_GIT_COMMIT_REF https://github.com/Lruihao/FixIt.git FixIt && npm install
     # or
-    git clone https://github.com/Lruihao/FixIt.git FixIt && cd FixIt && git checkout $VERCEL_GIT_COMMIT_SHA && npm install
+    rm -rf FixIt && git clone https://github.com/Lruihao/FixIt.git FixIt && cd FixIt && git checkout $VERCEL_GIT_COMMIT_SHA && npm install
 
     # build
     # `BUILD_DRAFTS`: `--buildDrafts` (Preview, Development)
