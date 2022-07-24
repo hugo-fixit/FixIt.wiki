@@ -1,30 +1,32 @@
+## Project Settings
+
 ```
 Framework Preset: Hugo
 Root Directory: ./ (Include source files outside of the Root Directory in the Build Step.)
 ```
 
-- useful
+## Configurations
 
-    ```bash useful
-    # Currently no command available
-    ```
+### v0.2.15 ⬆️
 
-    > By default, Vercel ignores certain files and folders for security and performance reasons, preventing them from being uploaded during the deployment process. [#ignored-files-and-folders](https://vercel.com/docs/concepts/deployments/build-step#ignored-files-and-folders)
+```bash useful
+# install
+npm install
 
-- deprecated
+# build
+# `BUILD_DRAFTS`: `--buildDrafts` (Preview, Development)
+npm run babel && hugo -v --source=docs --theme $PWD $BUILD_DRAFTS --gc --minify
 
-    ```bash deprecated
-    # install
+# output
+docs/public
+```
 
-    # last modify date error of posts
-    # build
-    hugo -v --source=exampleSite --themesDir ../.. --theme $PWD --gc --minify
+<details>
+  <summary><h3>v0.2.15 ⬇️ (deprecated)</h3></summary>
 
-    # output
-    exampleSite/public
-    ```
+> By default, Vercel ignores certain files and folders for security and performance reasons, preventing them from being uploaded during the deployment process. [#ignored-files-and-folders](https://vercel.com/docs/concepts/deployments/build-step#ignored-files-and-folders)
 
-    ```bash deprecated
+1.  ```bash deprecated
     # invalid in pull request
     # install
     rm -rf FixIt && git clone -b $VERCEL_GIT_COMMIT_REF https://github.com/Lruihao/FixIt.git FixIt && npm install
@@ -38,3 +40,16 @@ Root Directory: ./ (Include source files outside of the Root Directory in the Bu
     # output
     FixIt/exampleSite/public
     ```
+
+2.  ```bash deprecated
+    # install
+
+    # last modify date error of posts
+    # build
+    hugo -v --source=exampleSite --themesDir ../.. --theme $PWD --gc --minify
+
+    # output
+    exampleSite/public
+    ```
+
+</details>
