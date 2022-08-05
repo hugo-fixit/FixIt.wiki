@@ -15,7 +15,8 @@ npm install
 
 # build
 # `BUILD_DRAFTS`: `--buildDrafts` (Preview, Development)
-npm run babel && hugo -v --source=docs --theme $PWD $BUILD_DRAFTS --gc --minify
+# npm run babel && hugo -v --source=docs --theme $PWD $BUILD_DRAFTS --gc --minify
+npm run build:vercel
 
 # output
 docs/public
