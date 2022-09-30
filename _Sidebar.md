@@ -6,5 +6,6 @@ To see this theme in action, here is a live [demo site](https://fixit.lruihao.cn
 
 ## Related
 
-- [FixIt-Docs](https://github.com/Lruihao/FixIt-Docs)
-- [hugo-fixit-blog](https://github.com/hugo-fixit/hugo-fixit-blog)
+- [FixIt Docs](https://github.com/hugo-fixit/docs)
+- [FixIt Blog Template (Git)](https://github.com/hugo-fixit/hugo-fixit-blog-git)
+- [FixIt Blog Template (Go)](https://github.com/hugo-fixit/hugo-fixit-blog-go)
