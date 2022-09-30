@@ -7,4 +7,4 @@ To see this theme in action, here is a live [demo site](https://fixit.lruihao.cn
 ## Related
 
 - [FixIt-Docs](https://github.com/Lruihao/FixIt-Docs)
-- [hugo-blog](https://github.com/Lruihao/hugo-blog)
+- [hugo-fixit-blog](https://github.com/hugo-fixit/hugo-fixit-blog)
