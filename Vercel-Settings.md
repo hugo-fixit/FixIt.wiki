@@ -1,29 +1,56 @@
-## Project Settings
+## General
 
-```
+### Build & Development Settings
+
+```text useful
 Framework Preset: Hugo
-Root Directory: ./ (Include source files outside of the Root Directory in the Build Step.)
-```
 
-## Configurations
-
-### v0.2.15 ⬆️
-
-```bash useful
-# install
-npm install
-
-# build
-# `BUILD_DRAFTS`: `--buildDrafts` (Preview, Development)
 # npm run babel && hugo -v --source=docs --gc --minify --theme $PWD $BUILD_DRAFTS
-npm run build -- --theme $PWD $BUILD_DRAFTS
+Build Command: npm run build -- --theme $PWD $BUILD_DRAFTS
 
-# output
-docs/public
+Output Directory: docs/public
+
+Install Command: npm install
 ```
+
+### Root Directory
+
+### Node.js Version
+
+`14.x`
+
+`./` (Include source files outside of the Root Directory in the Build Step.)
+
+## Domains
+
+|Environment|Branch|Domain|Redirect|
+|:--|:--|:--|:--|
+|Production|master|fixit.lruihao.cn||
+|Production|master|hugofixit.vercel.app|fixit.lruihao.cn|
+|Preview|dev|pre.fixit.lruihao.cn||
+
+## Git
+
+### Production Branch
+
+`master`
+
+## Environment Variables
+
+|Variable|Value|Environment|
+|:--|:--|:--|
+|BUILD_DRAFTS|`--buildDrafts`|Preview|
+|HUGO_EXTENDED|`true`|Production, Preview|
+|HUGO_VERSION|`0.92.0`|Production, Preview|
+
+
+
+
+
+---
 
 <details>
-  <summary><h3>v0.2.15 ⬇️ (deprecated)</h3></summary>
+  <summary><b>v0.2.15 ⬇️ (deprecated)</b></summary>
 
 > By default, Vercel ignores certain files and folders for security and performance reasons, preventing them from being uploaded during the deployment process. [#ignored-files-and-folders](https://vercel.com/docs/concepts/deployments/build-step#ignored-files-and-folders)
 
