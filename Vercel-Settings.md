@@ -5,8 +5,8 @@
 ```text useful
 Framework Preset: Hugo
 
-# npm run babel && hugo -v --source=docs --gc --minify --theme $PWD $BUILD_DRAFTS
-Build Command: npm run build -- --theme $PWD $BUILD_DRAFTS
+# npm run babel && hugo -v --source=docs --gc --minify $BUILD_DRAFTS
+Build Command: npm run build -- $BUILD_DRAFTS
 
 Output Directory: docs/public
 
