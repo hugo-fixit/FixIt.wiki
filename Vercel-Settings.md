@@ -17,7 +17,7 @@ Install Command: npm install
 
 ### Node.js Version
 
-`14.x`
+`18.x`
 
 `./` (Include source files outside of the Root Directory in the Build Step.)
 
