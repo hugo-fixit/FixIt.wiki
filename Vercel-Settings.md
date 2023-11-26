@@ -41,11 +41,7 @@ Install Command: npm install
 |:--|:--|:--|
 |BUILD_DRAFTS|`--buildDrafts`|Preview|
 |HUGO_EXTENDED|`true`|Production, Preview|
-|HUGO_VERSION|`0.109.0`|Production, Preview|
-
-
-
-
+|HUGO_VERSION|`0.110.0`|Production, Preview|
 
 ---
 
