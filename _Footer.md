@@ -1,1 +1,1 @@
-<div align="center" >© 2021 - 2022 <a href="https://github.com/Lruihao/FixIt" target="_blank">FixIt</a></div>
+<div align="center" >© 2021 - 2024 <a href="https://github.com/Lruihao/FixIt" target="_blank">FixIt</a></div>
