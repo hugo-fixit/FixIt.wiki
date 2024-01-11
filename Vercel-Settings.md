@@ -2,6 +2,8 @@
 
 ### Build & Development Settings
 
+For FixIt demo
+
 ```text useful
 Framework Preset: Hugo
 
@@ -12,6 +14,21 @@ Output Directory: demo/public
 
 Install Command: npm install
 ```
+
+For FixIt docs
+
+```text useful
+Framework Preset: Hugo
+
+# hugo -v --gc --minify $BUILD_DRAFTS
+Build Command: npm run build -- $BUILD_DRAFTS
+
+Output Directory: public
+
+Install Command: npm install && amazon-linux-extras install golang1.19
+```
+
+> [Installing Go in the build image](https://vercel.com/docs/deployments/build-image#installing-go-in-the-build-image)
 
 ### Root Directory
 
