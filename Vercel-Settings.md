@@ -5,10 +5,10 @@
 ```text useful
 Framework Preset: Hugo
 
-# npm run babel && hugo -v --source=docs --gc --minify $BUILD_DRAFTS
+# hugo -v --source=demo --gc --minify $BUILD_DRAFTS
 Build Command: npm run build -- $BUILD_DRAFTS
 
-Output Directory: docs/public
+Output Directory: demo/public
 
 Install Command: npm install
 ```
@@ -22,6 +22,15 @@ Install Command: npm install
 `./` (Include source files outside of the Root Directory in the Build Step.)
 
 ## Domains
+
+For FixIt demo
+
+|Environment|Branch|Domain|Redirect|
+|:--|:--|:--|:--|
+|Production|master|demo.fixit.lruihao.cn||
+|Production|master|fixit-demo.vercel.app|demo.fixit.lruihao.cn|
+
+For FixIt docs
 
 |Environment|Branch|Domain|Redirect|
 |:--|:--|:--|:--|
@@ -41,7 +50,7 @@ Install Command: npm install
 |:--|:--|:--|
 |BUILD_DRAFTS|`--buildDrafts`|Preview|
 |HUGO_EXTENDED|`true`|Production, Preview|
-|HUGO_VERSION|`0.110.0`|Production, Preview|
+|HUGO_VERSION|`0.112.0`|Production, Preview|
 
 ---
 
